@@ -1,0 +1,15 @@
+# web automation
+selenium==4.23.1
+
+# Test Runner
+pytest==8.3.2
+pytest-html==4.1.1 
+pytest-xdist==3.6.1
+
+# database connectivity 
+
+mysql-connector-python==9.0.0
+
+# Loggin and utils
+
+python-dotenv==1.0.1 

@@ -1,0 +1,24 @@
+login_data:
+    - username: "standard_user"
+      password: "secret_sauce"
+      expected: "success"
+
+    - username: "locked_out_user"
+      password: "secret_sauce"
+      expected: "failure"
+
+    - username: "standard_user"
+      password: "wrong_password"
+      expected: "failure"
+
+    - username: "invalid_user"
+      password: "secret_sauce"
+      expected: "failure"
+
+    - username: ""
+      password: "secret_sauce"
+      expected: "failure"
+
+    - username: "standard_user"
+      password: ""
+      expected: "failure"
